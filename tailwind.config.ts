@@ -1,0 +1,1 @@
+import type { Config } from 'tailwindcss';export default {content:['./index.html','./src/**/*.{ts,tsx}'],theme:{extend:{colors:{brand:{blue:'#2563eb',green:'#16a34a',amber:'#f59e0b'}},boxShadow:{panel:'0 1px 2px rgba(0,0,0,.04)'},borderRadius:{xl2:'14px'}}},plugins:[],} satisfies Config;
